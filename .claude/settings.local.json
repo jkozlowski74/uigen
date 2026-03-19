@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"C:\\\\Users\\\\kozlo\\\\Szkolenie_cc\\\\uigen\" && npx vitest run src/lib/__tests__/auth.test.ts 2>&1)",
+      "mcp__playwright__browser_navigate"
+    ]
+  }
+}
